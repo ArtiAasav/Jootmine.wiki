@@ -1,6 +1,6 @@
 Jootmine
 
-Kondensaatorid (2 tükki) ja päise tihvtid (3 tükki).
+Kondensaatorid (2 tükki) ja väljaviigud (3 tükki).
 
 ![1000008556](https://github.com/user-attachments/assets/ad56c9ef-edac-49a5-a203-d616ad51787e)
 
